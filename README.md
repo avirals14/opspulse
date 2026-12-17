@@ -1,8 +1,14 @@
 # OpsPulse
 
+[![CI](https://github.com/avirals14/opspulse/actions/workflows/ci.yml/badge.svg)](https://github.com/avirals14/opspulse/actions/workflows/ci.yml)
+
+[Live demo](https://opspulse-bg53.onrender.com/)
+
+If deployed on Render's free instance, the demo may take a little longer to load after inactivity while the service starts.
+
 OpsPulse helps an operations lead identify which services need investigation during a ten-minute morning review. It uses the supplied historical JSON dataset and does not receive live telemetry.
 
-![OpsPulse dark dashboard](docs/dashboard-dark.jpg)
+![OpsPulse desktop dashboard](docs/dashboard-desktop.jpg)
 
 ## Quick start
 
