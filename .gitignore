@@ -1,0 +1,17 @@
+node_modules/
+dist/
+client/dist/
+*.log
+.env*
+node_modules
+.npmrc
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
+coverage/
+.DS_Store
+Thumbs.db

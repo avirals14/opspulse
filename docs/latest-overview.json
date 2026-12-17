@@ -1,0 +1,653 @@
+{
+  "metadata": {
+    "from": "2026-10-01",
+    "to": "2026-10-30",
+    "dateCount": 30,
+    "availableDates": [
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-03",
+      "2026-10-04",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-10",
+      "2026-10-11",
+      "2026-10-12",
+      "2026-10-13",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-17",
+      "2026-10-18",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-24",
+      "2026-10-25",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30"
+    ],
+    "services": [
+      "auth-api",
+      "ledger",
+      "media-resize",
+      "notifications",
+      "payments-api",
+      "reports",
+      "search",
+      "web-gateway"
+    ],
+    "regions": [
+      "ap-south-1",
+      "ap-southeast-1",
+      "eu-west-1",
+      "us-east-1"
+    ],
+    "serviceRegions": [
+      {
+        "service": "auth-api",
+        "region": "ap-south-1"
+      },
+      {
+        "service": "ledger",
+        "region": "ap-south-1"
+      },
+      {
+        "service": "media-resize",
+        "region": "us-east-1"
+      },
+      {
+        "service": "notifications",
+        "region": "ap-south-1"
+      },
+      {
+        "service": "payments-api",
+        "region": "ap-south-1"
+      },
+      {
+        "service": "reports",
+        "region": "eu-west-1"
+      },
+      {
+        "service": "search",
+        "region": "ap-southeast-1"
+      },
+      {
+        "service": "web-gateway",
+        "region": "ap-south-1"
+      }
+    ]
+  },
+  "date": "2026-10-30",
+  "service": null,
+  "kpis": {
+    "degradedServices": 1,
+    "serviceCount": 8,
+    "errorRatePct": 0.7609408876974333,
+    "worstDailyP95Ms": 1389
+  },
+  "totals": {
+    "requests": 1693167,
+    "errors": 12884,
+    "rateRequests": 1693167,
+    "errorRatePct": 0.7609408876974333,
+    "worstDailyP95Ms": 1389,
+    "worstP95Location": {
+      "service": "search",
+      "region": "ap-southeast-1",
+      "date": "2026-10-30"
+    },
+    "costUsd": 638.99,
+    "costEligibleUsd": 638.99,
+    "costRequests": 1693167,
+    "costPerMillionUsd": 377.3933699392913,
+    "observations": 8,
+    "latencyObservations": 8,
+    "costObservations": 8
+  },
+  "fleetTotals": {
+    "requests": 1693167,
+    "errors": 12884,
+    "rateRequests": 1693167,
+    "errorRatePct": 0.7609408876974333,
+    "worstDailyP95Ms": 1389,
+    "worstP95Location": {
+      "service": "search",
+      "region": "ap-southeast-1",
+      "date": "2026-10-30"
+    },
+    "costUsd": 638.99,
+    "costEligibleUsd": 638.99,
+    "costRequests": 1693167,
+    "costPerMillionUsd": 377.3933699392913,
+    "observations": 8,
+    "latencyObservations": 8,
+    "costObservations": 8
+  },
+  "services": [
+    {
+      "date": "2026-10-30",
+      "service": "auth-api",
+      "regions": [
+        "ap-south-1"
+      ],
+      "requests": 177806,
+      "errors": 439,
+      "rateRequests": 177806,
+      "errorRatePct": 0.2468983048940981,
+      "worstDailyP95Ms": 86,
+      "worstP95Location": {
+        "service": "auth-api",
+        "region": "ap-south-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 41.6,
+      "costEligibleUsd": 41.6,
+      "costRequests": 177806,
+      "costPerMillionUsd": 233.96285839622962,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "ap-south-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.24689830489409806,
+              "baseline": 0.21066794129622746,
+              "changePct": 17.19785334918417,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 86,
+              "baseline": 95,
+              "changePct": -9.473684210526317,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "ledger",
+      "regions": [
+        "ap-south-1"
+      ],
+      "requests": 64199,
+      "errors": 116,
+      "rateRequests": 64199,
+      "errorRatePct": 0.1806881727129706,
+      "worstDailyP95Ms": 170,
+      "worstP95Location": {
+        "service": "ledger",
+        "region": "ap-south-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 58.98,
+      "costEligibleUsd": 58.98,
+      "costRequests": 64199,
+      "costPerMillionUsd": 918.7058988457763,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "ap-south-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.1806881727129706,
+              "baseline": 0.215712198176884,
+              "changePct": -16.23646032070643,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 170,
+              "baseline": 147,
+              "changePct": 15.646258503401361,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "media-resize",
+      "regions": [
+        "us-east-1"
+      ],
+      "requests": 56335,
+      "errors": 435,
+      "rateRequests": 56335,
+      "errorRatePct": 0.7721665039495873,
+      "worstDailyP95Ms": 431,
+      "worstP95Location": {
+        "service": "media-resize",
+        "region": "us-east-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 77.25,
+      "costEligibleUsd": 77.25,
+      "costRequests": 56335,
+      "costPerMillionUsd": 1371.2612052897841,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "us-east-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.7721665039495873,
+              "baseline": 0.6839309428950863,
+              "changePct": 12.901238344473647,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 431,
+              "baseline": 451,
+              "changePct": -4.434589800443459,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "notifications",
+      "regions": [
+        "ap-south-1"
+      ],
+      "requests": 374486,
+      "errors": 828,
+      "rateRequests": 374486,
+      "errorRatePct": 0.22110305859231053,
+      "worstDailyP95Ms": 66,
+      "worstP95Location": {
+        "service": "notifications",
+        "region": "ap-south-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 33.54,
+      "costEligibleUsd": 33.54,
+      "costRequests": 374486,
+      "costPerMillionUsd": 89.56276069065332,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "ap-south-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.22110305859231053,
+              "baseline": 0.3337279010271488,
+              "changePct": -33.74750570395857,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 66,
+              "baseline": 61,
+              "changePct": 8.19672131147541,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "payments-api",
+      "regions": [
+        "ap-south-1"
+      ],
+      "requests": 87903,
+      "errors": 440,
+      "rateRequests": 87903,
+      "errorRatePct": 0.5005517445365915,
+      "worstDailyP95Ms": 186,
+      "worstP95Location": {
+        "service": "payments-api",
+        "region": "ap-south-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 86.51,
+      "costEligibleUsd": 86.51,
+      "costRequests": 87903,
+      "costPerMillionUsd": 984.1529868150121,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "ap-south-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.5005517445365915,
+              "baseline": 0.40816326530612246,
+              "changePct": 22.635177411464905,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 186,
+              "baseline": 182,
+              "changePct": 2.197802197802198,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "reports",
+      "regions": [
+        "eu-west-1"
+      ],
+      "requests": 10844,
+      "errors": 111,
+      "rateRequests": 10844,
+      "errorRatePct": 1.0236075248985614,
+      "worstDailyP95Ms": 1022,
+      "worstP95Location": {
+        "service": "reports",
+        "region": "eu-west-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 49,
+      "costEligibleUsd": 49,
+      "costRequests": 10844,
+      "costPerMillionUsd": 4518.627812615271,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "eu-west-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 1.0236075248985614,
+              "baseline": 0.8401284902396837,
+              "changePct": 21.839401566602298,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 1022,
+              "baseline": 973,
+              "changePct": 5.0359712230215825,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "search",
+      "regions": [
+        "ap-southeast-1"
+      ],
+      "requests": 276439,
+      "errors": 9911,
+      "rateRequests": 276439,
+      "errorRatePct": 3.585239419908189,
+      "worstDailyP95Ms": 1389,
+      "worstP95Location": {
+        "service": "search",
+        "region": "ap-southeast-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 132.04,
+      "costEligibleUsd": 132.04,
+      "costRequests": 276439,
+      "costPerMillionUsd": 477.6460629650664,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "degraded",
+      "detections": [
+        {
+          "region": "ap-southeast-1",
+          "status": "degraded",
+          "signals": {
+            "errorRate": {
+              "actual": 3.5852394199081896,
+              "baseline": 2.1450585734839747,
+              "changePct": 67.13946482520022,
+              "evaluable": true,
+              "triggered": true
+            },
+            "latency": {
+              "actual": 1389,
+              "baseline": 1019,
+              "changePct": 36.31010794896958,
+              "evaluable": true,
+              "triggered": true
+            }
+          },
+          "reasons": [
+            {
+              "metric": "errorRate",
+              "actual": 3.5852394199081896,
+              "baseline": 2.1450585734839747,
+              "changePct": 67.13946482520022,
+              "evaluable": true,
+              "triggered": true,
+              "actions": [
+                "Review error logs and request traces.",
+                "Check recent deployments and configuration changes."
+              ],
+              "suggestion": "Inspect error logs, request traces and recent configuration changes."
+            },
+            {
+              "metric": "latency",
+              "actual": 1389,
+              "baseline": 1019,
+              "changePct": 36.31010794896958,
+              "evaluable": true,
+              "triggered": true,
+              "actions": [
+                "Check dependency latency and timeouts.",
+                "Check recent deployments and configuration changes."
+              ],
+              "suggestion": "Inspect dependency latency, timeouts and recent deployments."
+            }
+          ],
+          "episodeStart": "2026-10-22",
+          "consecutiveDays": 9
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "service": "web-gateway",
+      "regions": [
+        "ap-south-1"
+      ],
+      "requests": 645155,
+      "errors": 604,
+      "rateRequests": 645155,
+      "errorRatePct": 0.09362091280389984,
+      "worstDailyP95Ms": 49,
+      "worstP95Location": {
+        "service": "web-gateway",
+        "region": "ap-south-1",
+        "date": "2026-10-30"
+      },
+      "costUsd": 160.07,
+      "costEligibleUsd": 160.07,
+      "costRequests": 645155,
+      "costPerMillionUsd": 248.11091908146102,
+      "observations": 1,
+      "latencyObservations": 1,
+      "costObservations": 1,
+      "status": "no_degradation_detected",
+      "detections": [
+        {
+          "region": "ap-south-1",
+          "status": "no_degradation_detected",
+          "signals": {
+            "errorRate": {
+              "actual": 0.09362091280389984,
+              "baseline": 0.11211833181702163,
+              "changePct": -16.498121862274754,
+              "evaluable": true,
+              "triggered": false
+            },
+            "latency": {
+              "actual": 49,
+              "baseline": 43,
+              "changePct": 13.953488372093023,
+              "evaluable": true,
+              "triggered": false
+            }
+          },
+          "reasons": [],
+          "episodeStart": null,
+          "consecutiveDays": 0
+        }
+      ]
+    }
+  ],
+  "attention": [
+    {
+      "service": "search",
+      "detections": [
+        {
+          "region": "ap-southeast-1",
+          "status": "degraded",
+          "signals": {
+            "errorRate": {
+              "actual": 3.5852394199081896,
+              "baseline": 2.1450585734839747,
+              "changePct": 67.13946482520022,
+              "evaluable": true,
+              "triggered": true
+            },
+            "latency": {
+              "actual": 1389,
+              "baseline": 1019,
+              "changePct": 36.31010794896958,
+              "evaluable": true,
+              "triggered": true
+            }
+          },
+          "reasons": [
+            {
+              "metric": "errorRate",
+              "actual": 3.5852394199081896,
+              "baseline": 2.1450585734839747,
+              "changePct": 67.13946482520022,
+              "evaluable": true,
+              "triggered": true,
+              "actions": [
+                "Review error logs and request traces.",
+                "Check recent deployments and configuration changes."
+              ],
+              "suggestion": "Inspect error logs, request traces and recent configuration changes."
+            },
+            {
+              "metric": "latency",
+              "actual": 1389,
+              "baseline": 1019,
+              "changePct": 36.31010794896958,
+              "evaluable": true,
+              "triggered": true,
+              "actions": [
+                "Check dependency latency and timeouts.",
+                "Check recent deployments and configuration changes."
+              ],
+              "suggestion": "Inspect dependency latency, timeouts and recent deployments."
+            }
+          ],
+          "episodeStart": "2026-10-22",
+          "consecutiveDays": 9
+        }
+      ],
+      "impact": {
+        "failedRequestsPct": 76.92486805339956,
+        "requestVolumePct": 16.326741544100493
+      },
+      "suggestions": [
+        "Review error logs and request traces.",
+        "Check recent deployments and configuration changes.",
+        "Check dependency latency and timeouts."
+      ]
+    }
+  ],
+  "detectionPolicy": {
+    "windowDays": 7,
+    "minHistory": 5,
+    "minRequests": 1000,
+    "errorRatio": 1.5,
+    "errorDeltaPp": 0.5,
+    "latencyRatio": 1.3,
+    "latencyDeltaMs": 100
+  },
+  "quality": {
+    "coverage": 0.9916666666666667,
+    "counts": {
+      "duplicateRecordsRemoved": 1,
+      "conflictingGroups": 1,
+      "conflictingRecords": 2,
+      "missingObservations": 1,
+      "missingLatency": 2,
+      "invalidCost": 1,
+      "normalizedIdentifiers": 1,
+      "invalidIdentity": 0,
+      "invalidMetrics": 0
+    }
+  }
+}
